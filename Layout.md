@@ -54,5 +54,5 @@ https://openclipart.org/download/220907/Circles-In-Circle.svg
 
 [Prototype](http://exandro.com/prys/sampler/)
 
-
+It will also be included an Audiocutter like this one, but faster [Simple Audio Cutter](https://audio-cutter.com/pt/) for people to upload only the best parts of the song or sample!
 
