@@ -3,6 +3,9 @@ Any doubts contact me
 
 Basically is the Greatest Wiki to map Samples and song parts!
 
+THERE IS HUGE POTENTIAL BECAUSE THERE ISN'T ANYTHING LIKE THIS ON THE MARKET!
+
+IT CAN REVOLUCIONIZE THE MUSIC / HIP HOP INDUSTRY BY MAPPING ALL SAMPLES AND ALL RAP TEMPLATES IN FICTIONAL FLEXIBLE MAPS!
 
    -Have you ever wondered about the awesome music you are missing out and ways to find it?
   - Do you have a Basic but Curious Interest For Accents?Will you like to discover Radio Worlds and integrate instantaneously your favorite radio songs intoplaylists ?
